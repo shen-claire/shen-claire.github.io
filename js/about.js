@@ -1,7 +1,7 @@
 // Edit these lists to add, remove, or reorder About content. All bracketed text
 // is intentionally a placeholder. Image paths can be relative, e.g. img/ABOUT/photo.jpg.
 const ABOUT_CONTENT = {
-    introduction: "Hi, I'm Claire. I've been creating art for as long as I can remember.",
+    introduction: '', // Add introductory text here when ready.
     portrait: { src: 'img/ABOUT/headshot.png', alt: 'Portrait of Claire Shen', placeholder: 'Optional portrait', caption: '' },
     awardHighlights: [
         'National Gold Medal — Scholastic Art & Writing Awards',
